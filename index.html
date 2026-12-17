@@ -4,7 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>qi · Tinturas de hongos</title>
-<meta name="description" content="qi: tinturas fúngicas elaboradas en Mendoza. Conocé el reishi (Ganoderma lucidum) y la tremella (Tremella fuciformis).">
+<meta name="description" content="qi: tinturas fúngicas elaboradas en Mendoza. Conocé el reishi (Ganoderma lucidum), la tremella (Tremella fuciformis) y la melena de león (Hericium erinaceus).">
+<meta property="og:title" content="qi · Tinturas de hongos">
+<meta property="og:description" content="Tinturas fúngicas elaboradas en Mendoza: reishi, tremella y melena de león.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#2f4a3c">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='48' fill='%232f4a3c'/%3E%3Cpath d='M50 18C38 28 33 40 33 47C33 56 40 62 50 62C60 62 67 56 67 47C67 40 62 28 50 18Z' fill='%23f2ede1'/%3E%3Cellipse cx='50' cy='46' rx='9' ry='4' fill='%232f4a3c'/%3E%3Crect x='47' y='46' width='6' height='12' rx='2' fill='%23f2ede1'/%3E%3Ctext x='50' y='88' text-anchor='middle' font-family='Helvetica,Arial,sans-serif' font-size='22' fill='%23f2ede1'%3Eqi%3C/text%3E%3C/svg%3E">
 <style>
 :root{
   --green:#2f4a3c; --deep:#223629; --cream:#f2ede1; --paper:#f6f1e4; --white:#fffdf7;
@@ -158,6 +163,8 @@ footer p{color:var(--cream);opacity:.75;margin:4px 0}
 @media(min-width:620px){.uses{grid-template-columns:repeat(3,1fr)}}
 .uses div{background:var(--white);border:1px solid var(--rule);border-radius:3px;padding:20px 18px;font-size:16px;line-height:1.55}
 .uses b{display:block;font-weight:400;font-size:20px;line-height:1.25;margin-bottom:6px}
+.uses.ic{grid-template-columns:1fr}@media(min-width:620px){.uses.ic{grid-template-columns:repeat(2,1fr)}}
+.uses.ic svg{width:46px;height:42px;display:block;margin-bottom:12px;fill:none;stroke:var(--accent);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
 .uses-note{font-family:Helvetica,Arial,sans-serif;font-size:13px;color:var(--muted);margin-top:18px;line-height:1.5}
 
 .uses.two{margin-top:26px}@media(min-width:620px){.uses.two{grid-template-columns:1fr 1fr}}
@@ -233,11 +240,15 @@ html.smooth{scroll-behavior:auto!important}
 body{position:relative}
 .dark{background:var(--dk,var(--green))}
 .mycelium{position:absolute;left:clamp(0px,calc(50vw - 462px),420px);top:0;width:64px;pointer-events:none;z-index:4;overflow:visible}
-.mycelium path{fill:none;stroke:var(--thread,#b59a6b);stroke-width:1.5;stroke-linecap:round;opacity:.8}
-.mycelium .br{stroke-width:1.2;stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 1s ease}
+.mycelium path{fill:none;stroke:var(--thread,#b59a6b);stroke-width:2.4;stroke-linecap:round;opacity:.95}
+.mycelium .br{stroke-width:1.6;stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 1.1s ease}
+.mycelium .br.t1{stroke-width:1.2}
+.mycelium .br.t2{stroke-width:.9}
 .mycelium .br.on{stroke-dashoffset:0}
-.mycelium circle{fill:var(--thread,#b59a6b);opacity:0;transition:opacity .6s ease .8s}
+.mycelium circle{fill:var(--thread,#b59a6b);opacity:0;transition:opacity .6s ease .9s}
+.mycelium circle.halo{fill:var(--thread,#b59a6b);}
 .mycelium circle.on{opacity:.95}
+.mycelium circle.halo.on{opacity:.22}
 .spores i.sp2{bottom:auto!important;animation:none!important;opacity:.55;position:absolute}
 .try{margin:26px auto 0;max-width:340px;text-align:center}
 .try .tl-lbl{display:block;font-family:Helvetica,Arial,sans-serif;font-size:11px;letter-spacing:.26em;text-transform:uppercase;opacity:.7;margin-bottom:4px}
@@ -262,6 +273,7 @@ body{position:relative}
 .ratio span{color:var(--accent,var(--green));margin:0 8px}
 @media(max-width:520px){.flow .fg{width:76px}.flow .fg small{font-size:12px}.ratio{font-size:16px}.ratio b{font-size:24px}}
 .flow{align-items:flex-start}.flow .op{margin-top:16px}
+@media(min-width:620px){.catalog .ccard:nth-child(3){grid-column:1/-1}}
 </style>
 </head>
 <body>
@@ -276,6 +288,7 @@ body{position:relative}
       <a href="#adaptogenos">Adaptógenos</a>
       <a href="#reishi">Reishi</a>
       <a href="#tremella">Tremella</a>
+      <a href="#melena">Melena</a>
     </div>
   </div>
 </nav>
@@ -323,6 +336,12 @@ body{position:relative}
         <div class="cmeta">Tintura fúngica<br>100 ml · 50 ml</div>
         <span class="cgo">Ver tremella</span>
       </a>
+      <a class="ccard rv" href="#melena">
+        <div class="cname">Melena de león</div>
+        <div class="clatin" style="color:#4a6a7a">Hericium erinaceus</div>
+        <div class="cmeta">Tintura de doble extracción<br>100 ml · 50 ml</div>
+        <span class="cgo">Ver melena de león</span>
+      </a>
     </div>
   </div>
 </section>
@@ -331,7 +350,7 @@ body{position:relative}
   <div class="wrap" style="text-align:center">
     <div class="kicker rv">Hongos adaptógenos</div>
     <h2 class="rv">Qué es un adaptógeno</h2>
-    <p class="rv" style="max-width:600px;margin-left:auto;margin-right:auto">Un adaptógeno es un hongo o una planta que la herbolaria usa desde hace siglos para ayudar al cuerpo a adaptarse al estrés del día a día y mantener su equilibrio. No actúa sobre un solo síntoma: acompaña al organismo de manera general, con un uso sostenido. Reishi y Tremella están entre los más elegidos.</p>
+    <p class="rv" style="max-width:600px;margin-left:auto;margin-right:auto">Un adaptógeno es un hongo o una planta que la herbolaria usa desde hace siglos para ayudar al cuerpo a adaptarse al estrés del día a día y mantener su equilibrio. No actúa sobre un solo síntoma: acompaña al organismo de manera general, con un uso sostenido. Reishi, Tremella y Melena de león están entre los más elegidos.</p>
     <div class="wave-wrap rv" id="waveWrap">
       <svg class="wave" viewBox="0 0 600 120" role="img" aria-label="Una onda agitada que se calma"><path id="wavePath" pathLength="1" d=""/></svg>
       <div class="wave-lbl"><span>Estrés</span><span>Equilibrio</span></div>
@@ -371,13 +390,16 @@ body{position:relative}
 
 <section class="cream" id="reishi-usos">
   <div class="wrap">
-    <div class="kicker rv">Usos más populares</div>
-    <h2 class="rv">Cómo se usa el reishi</h2>
-    <p class="rv">Es uno de los hongos más conocidos del mundo del bienestar. Estas son las formas en que más se lo usa.</p>
-    <div class="uses">
-      <div class="rv"><b>En infusión o decocción</b>La forma clásica: el hongo laminado o en polvo se hierve largo rato. Es amargo, y la tintura es una manera práctica de tomarlo.</div>
-      <div class="rv"><b>Como ritual de la noche</b>Se lo suele tomar hacia el final del día. Popularmente se lo asocia con el descanso y el sueño.</div>
-      <div class="rv"><b>Para el bienestar general</b>En Asia se lo usó durante siglos como tónico de longevidad. Hoy se lo conoce como adaptógeno y se lo asocia popularmente con las defensas y el equilibrio del cuerpo.</div>
+    <div class="kicker rv">Usos medicinales</div>
+    <h2 class="rv">Para qué se usa el reishi</h2>
+    <p class="rv">Lingzhi en China, reishi en Japón. Más de 2000 años como hongo medicinal: ya figuraba entre las hierbas “superiores” de los antiguos tratados chinos.</p>
+    <div class="uses ic">
+      <div class="rv"><svg viewBox="0 0 56 52" aria-hidden="true"><path d="M36 8a18 18 0 1 0 12 28A15 15 0 0 1 36 8z"/><path d="M44 10v6M41 13h6"/></svg><em>Medicina tradicional</em><b>Calmar el espíritu</b>Se lo llama tónico del shen, el “espíritu”. Tradicionalmente se lo asocia con la calma, el descanso y el sueño.</div>
+      <div class="rv"><svg viewBox="0 0 56 52" aria-hidden="true"><path d="M28 8v20M28 28c-4 4-6 4-8 4M28 28c4 4 6 4 8 4"/><path d="M22 18c-8 2-12 14-12 24 0 4 6 4 10 0 3-3 3-9 2-14M34 18c8 2 12 14 12 24 0 4-6 4-10 0-3-3-3-9-2-14"/></svg><em>Medicina tradicional</em><b>Pulmones y respiración</b>Se lo usó para la tos persistente y para acompañar la respiración, sobre todo en épocas de frío.</div>
+      <div class="rv"><svg viewBox="0 0 56 52" aria-hidden="true"><path d="M28 6l18 6v14c0 12-8 18-18 22C18 44 10 38 10 26V12z"/><path d="M20 26l6 6 10-12"/></svg><em>Uso popular</em><b>Defensas</b>Se lo conoce como adaptógeno: popularmente se lo asocia con la resistencia y las defensas del cuerpo.</div>
+      <div class="rv"><svg viewBox="0 0 56 52" aria-hidden="true"><path d="M28 44C10 32 8 18 16 12c6-4 12 0 12 6 0-6 6-10 12-6 8 6 6 20-12 32z"/></svg><em>Medicina tradicional</em><b>Corazón y circulación</b>En la tradición china se lo asocia con el corazón, la circulación y la serenidad.</div>
+      <div class="rv"><svg viewBox="0 0 56 52" aria-hidden="true"><path d="M10 42C10 20 24 8 46 8c0 22-12 36-32 36"/><path d="M10 42L34 20"/></svg><em>Medicina tradicional</em><b>Hígado y depuración</b>Tradicionalmente asociado con el hígado y con ayudar al cuerpo a depurarse.</div>
+      <div class="rv"><svg viewBox="0 0 56 52" aria-hidden="true"><circle cx="28" cy="30" r="9"/><path d="M28 10v6M12 30H6M50 30h-6M16 18l4 4M40 18l-4 4M10 44h36"/></svg><em>Medicina tradicional</em><b>Longevidad</b>Fue el hongo de la larga vida: se lo tomó durante siglos como tónico para sostener la vitalidad.</div>
     </div>
   </div>
 </section>
@@ -489,13 +511,13 @@ body{position:relative}
 
 <section class="cream" id="tremella-usos">
   <div class="wrap">
-    <div class="kicker rv">Usos más populares</div>
-    <h2 class="rv">Cómo se usa la tremella</h2>
-    <p class="rv">Entre los hongos medicinales, es uno de los más ligados a la cocina y a la belleza.</p>
-    <div class="uses">
-      <div class="rv"><b>En la cocina</b>Se remoja y se cocina en sopas dulces o saladas, y también se suma a avenas, postres y bebidas. Aporta textura, casi sin sabor.</div>
-      <div class="rv"><b>Cuidado de la piel</b>Muy usada en el cuidado de la piel. Popularmente se la asocia con la hidratación y la piel luminosa, y se la compara con el ácido hialurónico por su capacidad de retener agua.</div>
-      <div class="rv"><b>Tradición china</b>Se la considera un tónico suave, asociado tradicionalmente con los pulmones, la frescura del cuerpo y la longevidad.</div>
+    <div class="kicker rv">Usos medicinales</div>
+    <h2 class="rv">Para qué se usa la tremella</h2>
+    <p class="rv">Yin er en China, “oreja de plata”. Se cultiva desde hace siglos. En la cocina china también se come, pero acá nos interesa su uso como remedio suave.</p>
+    <div class="uses ic">
+      <div class="rv"><svg viewBox="0 0 56 52" aria-hidden="true"><path d="M28 8v20M28 28c-4 4-6 4-8 4M28 28c4 4 6 4 8 4"/><path d="M22 18c-8 2-12 14-12 24 0 4 6 4 10 0 3-3 3-9 2-14M34 18c8 2 12 14 12 24 0 4-6 4-10 0-3-3-3-9-2-14"/></svg><em>Medicina tradicional</em><b>Pulmones y garganta</b>Se dice que “humedece el pulmón”: se la usó para la tos seca, la garganta irritada y la sequedad.</div>
+      <div class="rv"><svg viewBox="0 0 56 52" aria-hidden="true"><path d="M28 6c9 11 14 17 14 24a14 14 0 0 1-28 0c0-7 5-13 14-24z"/><path d="M20 32a8 8 0 0 0 8 8"/></svg><em>Uso popular</em><b>Piel</b>Popularmente se la asocia con la hidratación y la piel luminosa. Se la conoce como el hongo de la belleza.</div>
+      <div class="rv"><svg viewBox="0 0 56 52" aria-hidden="true"><circle cx="28" cy="30" r="9"/><path d="M28 10v6M12 30H6M50 30h-6M16 18l4 4M40 18l-4 4M10 44h36"/></svg><em>Medicina tradicional</em><b>Tónico suave</b>En China se la considera un tónico delicado, apto para todos los días y asociado con la longevidad.</div>
     </div>
   </div>
 </section>
@@ -524,6 +546,93 @@ body{position:relative}
       </div>
     </div>
     <p class="ing rv"><b>Ingredientes:</b> alcohol de cereal, agua y cuerpo fructífero de <i>Tremella fuciformis</i>.</p>
+
+    <h2 style="margin-top:60px" class="rv">Cómo se toma</h2>
+    <div class="dose rv">
+      <svg class="dropper" viewBox="0 0 60 100" aria-hidden="true">
+        <rect x="22" y="2" width="16" height="22" rx="8" fill="#e3c9a0"/>
+        <rect x="18" y="22" width="24" height="7" rx="2" fill="#f2ede1"/>
+        <path d="M26 29H34V54L30 64L26 54Z" fill="rgba(227,201,160,.35)" stroke="#f2ede1" stroke-width="1.4" stroke-linejoin="round"/>
+        <path class="drop" d="M30 66C27 71 26 74 26 76a4 4 0 0 0 8 0C34 74 33 71 30 66Z" fill="#e3c9a0"/>
+        <ellipse class="rip" cx="30" cy="97" rx="9" ry="1.8" fill="none" stroke="#e3c9a0" stroke-width="1"/>
+      </svg>
+      <small>Por día</small>
+      <div class="big"><span data-count="20">20</span> a <span data-count="40">40</span> gotas</div>
+      <p>1 ml equivale a unas 20 gotas.</p>
+    </div>
+    <div class="tri">
+      <div class="rv"><b>Antes de usar</b>Agitar antes de usar.</div>
+      <div class="rv"><b>Cómo</b>Puede diluirse en infusiones frías o en agua.</div>
+      <div class="rv"><b>Conservación</b>En un lugar fresco y al abrigo de la luz.</div>
+    </div>
+  </div>
+</section>
+
+<section class="dark reishi-head" id="melena">
+  <div class="wrap">
+    <div class="kicker rv">Tintura</div>
+    <h2 class="rv rname" style="font-size:clamp(44px,11.5vw,76px)">Melena de león</h2>
+    <div class="clatin rv">Hericium erinaceus</div>
+    <p class="rv" style="margin-top:18px">Tintura de doble extracción</p><svg viewBox="0 0 120 40" width="120" height="40" aria-hidden="true" style="display:block;margin:16px auto 0;fill:none;stroke:var(--gold);stroke-width:1.5;stroke-linecap:round"><circle cx="48" cy="20" r="14"/><circle cx="72" cy="20" r="14"/><path d="M60 9.5a14 14 0 0 1 0 21" stroke-width="2.4"/></svg>
+    <div class="cta-row">
+      <a class="btn solid" href="#melena-tintura">Presentaciones</a>
+      <a class="btn line" href="#melena-historia">Su historia</a>
+    </div>
+  </div>
+</section>
+
+<section id="melena-historia" class="dark2">
+  <div class="wrap">
+    <div class="kicker rv">Un hongo con historia</div>
+    <h2 class="rv">Una melena blanca de las montañas de Asia</h2>
+    <p class="rv">La melena de león es un hongo blanco y sin sombrero, que cuelga en cascada de finas espinas, como una melena. Su nombre científico, <i>erinaceus</i>, significa “erizo”. En China se lo llama <i>houtou</i>, “cabeza de mono”, y en Japón, <i>yamabushitake</i>.</p>
+    <ul class="tl">
+      <li class="rv"><span class="when">En la cocina china</span><b>Un manjar de montaña</b><p>Figura entre los “Cuatro platos famosos” de China, junto con la aleta de tiburón, el pepino de mar y la pata de oso.</p></li>
+      <li class="rv"><span class="when">Medicina tradicional china</span><b>Alimento y remedio</b><p>Se lo usó durante siglos como alimento medicinal, asociado tradicionalmente con el estómago y la digestión.</p></li>
+      <li class="rv"><span class="when">En Japón</span><b>Yamabushitake</b><p>Su nombre recuerda a los <i>yamabushi</i>, ascetas de montaña del Shugendō, cuyas borlas de vestimenta se parecen a este hongo.</p></li>
+    </ul>
+    <p class="quote rv">Cocinado, su textura fibrosa recuerda a la del cangrejo.</p>
+  </div>
+</section>
+
+<section class="cream" id="melena-usos">
+  <div class="wrap">
+    <div class="kicker rv">Usos medicinales</div>
+    <h2 class="rv">Para qué se usa la melena de león</h2>
+    <p class="rv">Hou tou gu en China, yamabushitake en Japón. Fue plato de emperadores, pero sobre todo medicina de monjes de montaña.</p>
+    <div class="uses ic">
+      <div class="rv"><svg viewBox="0 0 56 52" aria-hidden="true"><path d="M22 6v12c0 6-12 6-12 20a10 10 0 0 0 10 10c14 0 26-8 26-22 0-6-6-8-10-4-4 4-10 0-10-6V6"/></svg><em>Medicina tradicional</em><b>Estómago y digestión</b>Tradicionalmente se la usó para el estómago delicado y la digestión. Es su uso medicinal más antiguo.</div>
+      <div class="rv"><svg viewBox="0 0 56 52" aria-hidden="true"><path d="M28 8v38M28 14c-8-6-18 2-14 10-6 4-2 14 6 14 2 6 8 8 8 8M28 14c8-6 18 2 14 10 6 4 2 14-6 14-2 6-8 8-8 8"/></svg><em>Uso popular</em><b>Memoria y concentración</b>Hoy es de las más elegidas para el estudio y el trabajo. Popularmente se la asocia con la claridad mental y el enfoque.</div>
+      <div class="rv"><svg viewBox="0 0 56 52" aria-hidden="true"><path d="M6 20l22-12 22 12M10 20h36M14 20v22M24 20v22M32 20v22M42 20v22M8 42h40"/></svg><em>Medicina tradicional</em><b>Meditación</b>Los yamabushi, monjes de montaña en Japón, la usaban para la concentración en sus prácticas.</div>
+      <div class="rv"><svg viewBox="0 0 56 52" aria-hidden="true"><circle cx="28" cy="30" r="9"/><path d="M28 10v6M12 30H6M50 30h-6M16 18l4 4M40 18l-4 4M10 44h36"/></svg><em>Medicina tradicional</em><b>Vitalidad</b>En China, Corea y Japón se la consideró un tónico general, asociado con la energía y el bienestar.</div>
+    </div>
+  </div>
+</section>
+
+<section id="melena-elaboracion">
+  <div class="wrap">
+    <div class="kicker rv">Elaboración</div>
+    <h2 class="rv">Dos extracciones, una tintura</h2>
+    <div class="flow"><div class="fg rv"><svg viewBox="0 0 56 52" aria-hidden="true"><path d="M10 22h36l-4 20a6 6 0 0 1-6 5H20a6 6 0 0 1-6-5z"/><path d="M34 6l-8 18"/><circle cx="35" cy="5" r="2.5"/></svg><span>Molienda</span></div><i class="op rv" aria-hidden="true">→</i><div class="fg rv"><svg viewBox="0 0 56 52" aria-hidden="true"><path d="M22 6h12M25 6v12L14 40h28L31 18V6"/><path d="M19 32h18"/></svg><span>Extracción alcohólica</span><small>Hericenonas</small></div><i class="op rv" aria-hidden="true">→</i><div class="fg rv"><svg viewBox="0 0 56 52" aria-hidden="true"><path d="M10 24h36v10a12 12 0 0 1-12 12H22A12 12 0 0 1 10 34z"/><path d="M6 24h44M20 18c0-4 4-4 4-8M32 18c0-4 4-4 4-8"/></svg><span>Decocción</span><small>Polisacáridos</small></div><i class="op rv" aria-hidden="true">→</i><div class="fg rv"><svg viewBox="0 0 56 52" aria-hidden="true"><path d="M18 6c5 7 8 11 8 15a8 8 0 0 1-16 0c0-4 3-8 8-15z"/><path d="M38 14c5 7 8 11 8 15a8 8 0 0 1-16 0c0-4 3-8 8-15z"/><path d="M14 44h28"/></svg><span>Mezcla hidroalcohólica</span></div></div>
+    <p class="ratio rv"><b>1 g</b> de hongo seco <span aria-hidden="true">→</span> <b>7,5 ml</b> de tintura</p>
+  </div>
+</section>
+
+<section class="cream" id="melena-tintura">
+  <div class="wrap">
+    <div class="kicker rv">La tintura</div>
+    <h2 class="rv">Presentaciones</h2>
+    <div class="prod">
+      <div class="pcard rv">
+        <div class="ml"><span data-count="100">100</span><small>ml</small></div>
+        <div class="t">Gotero</div>
+      </div>
+      <div class="pcard rv">
+        <div class="ml"><span data-count="50">50</span><small>ml</small></div>
+        <div class="t">Gotero</div>
+      </div>
+    </div>
+    <p class="ing rv"><b>Ingredientes:</b> alcohol de cereal, agua y cuerpo fructífero de <i>Hericium erinaceus</i>.</p>
 
     <h2 style="margin-top:60px" class="rv">Cómo se toma</h2>
     <div class="dose rv">
@@ -624,7 +733,7 @@ body{position:relative}
 
   /* scroll: barra, nav, parallax, seccion activa */
   var prog = $('#prog'), nav = $('nav'), hero = $('.hero');
-  var links = $$('nav .links a'), secs = ['adaptogenos','reishi','tremella'].map(function(id){ return document.getElementById(id); });
+  var links = $$('nav .links a'), secs = ['adaptogenos','reishi','tremella','melena'].map(function(id){ return document.getElementById(id); });
   var ticking = false;
   function onScroll(){
     var y = window.pageYOffset, h = document.documentElement.scrollHeight - window.innerHeight;
@@ -699,7 +808,8 @@ body{position:relative}
   var PAL = {
     intro:   {'--accent':'#8a3324','--paper':'#f6f1e4','--cream':'#f2ede1','--dk':'#2f4a3c','--thread':'#b59a6b'},
     reishi:  {'--accent':'#8a3324','--paper':'#f5ebdf','--cream':'#eee2d0','--dk':'#1f3329','--thread':'#b8754f'},
-    tremella:{'--accent':'#a0701c','--paper':'#f8f6ee','--cream':'#f0eee3','--dk':'#46685d','--thread':'#c9a24a'}
+    tremella:{'--accent':'#a0701c','--paper':'#f8f6ee','--cream':'#f0eee3','--dk':'#46685d','--thread':'#c9a24a'},
+    melena:  {'--accent':'#4a6a7a','--paper':'#f4f5f2','--cream':'#eaeeec','--dk':'#3b5663','--thread':'#8aa8b6'}
   };
   var state = {}, goal = {}, animC = false, activeKey = '';
   Object.keys(PAL.intro).forEach(function(p){ state[p] = hex(PAL.intro[p]); goal[p] = state[p].slice(); });
@@ -740,16 +850,52 @@ body{position:relative}
     }
     trunk = document.createElementNS(NS,'path'); trunk.setAttribute('d',d); myc.appendChild(trunk);
     branches = [];
+    var seed = 7;
+    function rnd(){ seed |= 0; seed = seed + 0x6D2B79F5 | 0; var t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }
+    function add(x1,y1,dir,len,depth,thr,maxd){
+      var dy = (10 + rnd()*26) * (depth ? (rnd()<.5 ? -.7 : 1) : 1);
+      var ex = x1 + dir*len, ey = y1 + dy;
+      var b = document.createElementNS(NS,'path');
+      b.setAttribute('class','br' + (depth ? ' t'+Math.min(depth,2) : ''));
+      b.setAttribute('pathLength','1');
+      b.setAttribute('d','M'+x1.toFixed(1)+' '+y1.toFixed(1)+' C'+(x1+dir*len*.45).toFixed(1)+' '+(y1-3+rnd()*4).toFixed(1)+' '+(x1+dir*len*.7).toFixed(1)+' '+(y1+dy*.55).toFixed(1)+' '+ex.toFixed(1)+' '+ey.toFixed(1));
+      b.style.transitionDelay = (depth*0.45)+'s';
+      myc.appendChild(b);
+      var els = [b];
+      var c = document.createElementNS(NS,'circle');
+      c.setAttribute('cx',ex.toFixed(1)); c.setAttribute('cy',ey.toFixed(1)); c.setAttribute('r',(3.2-depth*.7).toFixed(1));
+      myc.appendChild(c); els.push(c);
+      if(depth<=1){
+        var h = document.createElementNS(NS,'circle'); h.setAttribute('class','halo');
+        h.setAttribute('cx',ex.toFixed(1)); h.setAttribute('cy',ey.toFixed(1)); h.setAttribute('r',(7-depth*2).toFixed(1));
+        myc.appendChild(h); els.push(h);
+      }
+      branches.push({y:thr+depth*26, els:els});
+      if(depth<maxd){
+        var t = .5 + rnd()*.15;
+        var sx = x1 + dir*len*t, sy = y1 + dy*t*.8;
+        add(sx,sy,dir*(rnd()<.8?1:-1),len*(.5+rnd()*.2),depth+1,thr,maxd);
+        if(depth===0 && len>(small?20:40)) add(x1+dir*len*.25,y1+dy*.2,dir,len*.4,depth+1,thr,maxd);
+      }
+    }
+    var step = small ? 150 : 92, side = 1, idx = 0;
+    for(var yy = 230; yy < docH-60; yy += step + rnd()*30){
+      var bx = xAt(yy,A,B,x0);
+      if(small){
+        add(bx,yy,1,10+rnd()*8,0,yy,1);
+      }else{
+        var dir = (idx++ % 3 === 2) ? -1 : 1;           /* mayoria a la derecha, algunas a la izquierda */
+        var len = dir>0 ? 34+rnd()*34 : 70+rnd()*70;
+        add(bx,yy,dir,len,0,yy,2);
+        if(rnd()<.55) add(bx,yy+36+rnd()*18,-dir,(dir>0?70+rnd()*60:34+rnd()*26),0,yy+36,2);
+      }
+    }
+    /* ramas principales al comienzo de cada seccion */
     Array.prototype.forEach.call(document.querySelectorAll('body > section, footer'), function(sec){
       var y = sec.offsetTop + 6; if(y < 200) return;
-      var bx = xAt(y,A,B,x0), ex = bx + bl, ey = y + 18;
-      var b = document.createElementNS(NS,'path');
-      b.setAttribute('class','br'); b.setAttribute('pathLength','1');
-      b.setAttribute('d','M'+bx.toFixed(1)+' '+y+' C'+(bx+bl*.55).toFixed(1)+' '+y+' '+(bx+bl*.35).toFixed(1)+' '+(y+14)+' '+ex.toFixed(1)+' '+ey);
-      var c = document.createElementNS(NS,'circle');
-      c.setAttribute('cx',ex.toFixed(1)); c.setAttribute('cy',ey); c.setAttribute('r','2.4');
-      myc.appendChild(b); myc.appendChild(c);
-      branches.push({y:y,b:b,c:c});
+      var bx = xAt(y,A,B,x0);
+      add(bx,y,1,small?14:70,0,y,small?1:2);
+      if(!small) add(bx,y+8,-1,110,0,y,2);
     });
     document.body.appendChild(myc);
     trunkLen = trunk.getTotalLength();
@@ -763,13 +909,14 @@ body{position:relative}
     trunk.style.strokeDashoffset = trunkLen*(1-p);
     branches.forEach(function(o){
       var on = reduce || (y + vh*0.72 > o.y);
-      o.b.classList.toggle('on', on); o.c.classList.toggle('on', on);
+      o.els.forEach(function(e){ e.classList.toggle('on', on); });
     });
   }
-  var elR = document.getElementById('reishi'), elT = document.getElementById('tremella');
+  var elR = document.getElementById('reishi'), elT = document.getElementById('tremella'), elM = document.getElementById('melena');
   function onScroll(){
     var mid = window.pageYOffset + window.innerHeight*0.5, key = 'intro';
-    if(elT && mid >= elT.offsetTop) key = 'tremella';
+    if(elM && mid >= elM.offsetTop) key = 'melena';
+    else if(elT && mid >= elT.offsetTop) key = 'tremella';
     else if(elR && mid >= elR.offsetTop) key = 'reishi';
     setPalette(key); updMyc();
   }
